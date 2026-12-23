@@ -164,3 +164,58 @@ Commit Hash 7c0b7ee06b6cb7484fff500baccac4f65debe57f
 
 
     *** ALL GOOD ***
+
+Version 3: invntt_asm initial implementation
+Commit Hash
+    === Test 1: Keypair Generation ===
+
+    ✓ Keypair generation test vector PASSED
+
+
+    === Test 2: Encapsulation ===
+
+    ✓ Encapsulation test vector PASSED
+
+
+    === Test 3: Decapsulation ===
+
+    ✓ Decapsulation test vector PASSED
+
+
+    === Test 4: Functional KEM Test ===
+
+    ✓ Functional KEM test PASSED
+
+
+    === Benchmarks ===
+
+    cycles for poly_ntt: 
+    14378
+
+    cycles for keypair generation: 
+    1060790
+
+    cycles for encapsulation: 
+    1154594
+
+    cycles for decapsulation: 
+    1318981
+
+    Benchmarks completed!
+
+
+    === Stack Usage Measurements ===
+
+    Measuring keypair generation stack usage...
+
+    stack usage for keypair generation: 10524 bytes
+    Measuring encapsulation stack usage...
+
+    stack usage for encapsulation: 13660 bytes
+    Measuring decapsulation stack usage...
+
+    stack usage for decapsulation: 14724 bytes
+    Stack measurements completed!
+
+
+    *** ALL GOOD ***

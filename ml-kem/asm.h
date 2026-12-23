@@ -8,5 +8,6 @@ ML-KEM assembly function prototypes
 #include <stdint.h>
 
 void ntt_asm(int16_t r[256]);
+void invntt_asm(int16_t r[256]);
 
 #endif

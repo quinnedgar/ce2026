@@ -6,6 +6,8 @@
     .align  2
     .type zetas_asm, %object
     .size zetas_asm, 256
+    .global zetas_asm
+    .type zetas_asm, %object
 
     zetas_asm:
         .hword  -1044,  -758,  -359, -1517,  1493,  1422,   287,   202
@@ -33,13 +35,13 @@
     @ r6 = a0   r7 = a1  r8 = t0     r9 = t1    r10 = m
     @ r11 = qr  r12 = r+512
 
-        push    {r4-r11, lr}
-        movw    r11, #3329          @ r11: qr = (3327 << 16) | 3329
-        movt    r11, #3327
-        ldr     r1, =zetas_asm
-        adds    r1, r1, #2           @ zp = &zetas[1]
-        mov     r3, #256
-        add     r12, r0, #512
+        push {r4-r11, lr}
+        movw r11, #3329          @ r11: qr = (3327 << 16) | 3329
+        movt r11, #3327
+        ldr r1, =zetas_asm
+        adds r1, r1, #2           @ zp = &zetas[1]
+        mov r3, #256
+        add r12, r0, #512
     
     layer:
         mov     r2, r0                  @ p = r
@@ -52,18 +54,18 @@
         ldr     r6, [r2]                @ a0 = r[j+1]:r[j]
         ldr     r7, [r2, r3]            @ a1 = r[j+len+1]:r[j+len]
 
-        @ double butterfly
+        @ Montgomery multiply (butterfly)
         smulbb  r8, r7, r5
         smultb  r9, r7, r5
         smulbt  r10, r8, r11
         smlabb  r8, r10, r11, r8
-        smulbt  r10, r9, r11
-        smlabb  r9, r10, r11, r9
-        pkhtb   r8, r9, r8, asr #16
-        usub16  r7, r6, r8
-        uadd16  r6, r6, r8
-        str     r7, [r2, r3]
-        str     r6, [r2], #4
+        smulbt r10, r9, r11
+        smlabb r9, r10, r11, r9
+        pkhtb r8, r9, r8, asr #16
+        usub16 r7, r6, r8
+        uadd16 r6, r6, r8
+        str r7, [r2, r3]
+        str r6, [r2], #4
 
         cmp     r2, r4
         bne     pair                    @ until p == end
