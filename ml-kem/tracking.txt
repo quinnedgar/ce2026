@@ -1,0 +1,165 @@
+Part B Tracking Document
+
+Version 0 (Default Code, No Edits)
+Commit Hash ba51b001a377739400da30be1b6f0bc9cbae4a7c
+    === Test 1: Keypair Generation ===
+
+    ✓ Keypair generation test vector PASSED
+
+
+    === Test 2: Encapsulation ===
+
+    ✓ Encapsulation test vector PASSED
+
+
+    === Test 3: Decapsulation ===
+
+    ✓ Decapsulation test vector PASSED
+
+
+    === Test 4: Functional KEM Test ===
+
+    ✓ Functional KEM test PASSED
+
+
+    === Benchmarks ===
+
+    cycles for poly_ntt:
+    32476
+
+    cycles for keypair generation:
+    1358485
+
+    cycles for encapsulation:
+    1526538
+
+    cycles for decapsulation:
+    1776137
+
+    Benchmarks completed!
+
+
+    === Stack Usage Measurements ===
+
+    Measuring keypair generation stack usage...
+
+    stack usage for keypair generation: 10472 bytes
+    Measuring encapsulation stack usage...
+
+    stack usage for encapsulation: 13608 bytes
+    Measuring decapsulation stack usage...
+
+    stack usage for decapsulation: 14672 bytes
+    Stack measurements completed!
+
+
+    *** ALL GOOD ***
+
+Version 1 (Phase A Keccak Implementation)
+Commit Hash 237869b83b3a8dd323ed7a0883b850d704c8853a
+    === Test 1: Keypair Generation ===
+
+    ✓ Keypair generation test vector PASSED
+
+
+    === Test 2: Encapsulation ===
+
+    ✓ Encapsulation test vector PASSED
+
+
+    === Test 3: Decapsulation ===
+
+    ✓ Decapsulation test vector PASSED
+
+
+    === Test 4: Functional KEM Test ===
+
+    ✓ Functional KEM test PASSED
+
+
+    === Benchmarks ===
+
+    cycles for poly_ntt: 
+    32476
+
+    cycles for keypair generation: 
+    1153830
+
+    cycles for encapsulation: 
+    1317109
+
+    cycles for decapsulation: 
+    1566709
+
+    Benchmarks completed!
+
+
+    === Stack Usage Measurements ===
+
+    Measuring keypair generation stack usage...
+
+    stack usage for keypair generation: 10524 bytes
+    Measuring encapsulation stack usage...
+
+    stack usage for encapsulation: 13660 bytes
+    Measuring decapsulation stack usage...
+
+    stack usage for decapsulation: 14724 bytes
+    Stack measurements completed!
+
+
+    *** ALL GOOD ***
+
+Version 2 ntt_asm simple implementation
+    === Test 1: Keypair Generation ===
+
+    ✓ Keypair generation test vector PASSED
+
+
+    === Test 2: Encapsulation ===
+
+    ✓ Encapsulation test vector PASSED
+
+
+    === Test 3: Decapsulation ===
+
+    ✓ Decapsulation test vector PASSED
+
+
+    === Test 4: Functional KEM Test ===
+
+    ✓ Functional KEM test PASSED
+
+
+    === Benchmarks ===
+
+    cycles for poly_ntt: 
+    14378
+
+    cycles for keypair generation: 
+    1044651
+
+    cycles for encapsulation: 
+    1262224
+
+    cycles for decapsulation: 
+    1457554
+
+    Benchmarks completed!
+
+
+    === Stack Usage Measurements ===
+
+    Measuring keypair generation stack usage...
+
+    stack usage for keypair generation: 10524 bytes
+    Measuring encapsulation stack usage...
+
+    stack usage for encapsulation: 13660 bytes
+    Measuring decapsulation stack usage...
+
+    stack usage for decapsulation: 14724 bytes
+    Stack measurements completed!
+
+
+    *** ALL GOOD ***

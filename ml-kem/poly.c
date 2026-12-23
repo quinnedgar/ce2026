@@ -6,6 +6,7 @@
 #include "cbd.h"
 #include "symmetric.h"
 #include "verify.h"
+ #include "asm.h"
 
 /*************************************************
 * Name:        poly_compress
@@ -260,7 +261,8 @@ void poly_getnoise_eta2(poly *r, const uint8_t seed[KYBER_SYMBYTES], uint8_t non
 **************************************************/
 void poly_ntt(poly *r)
 {
-  ntt(r->coeffs);
+  // ntt(r->coeffs);
+  ntt_asm(r->coeffs);
   poly_reduce(r);
 }
 
