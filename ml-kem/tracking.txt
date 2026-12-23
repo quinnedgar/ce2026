@@ -111,6 +111,7 @@ Commit Hash 237869b83b3a8dd323ed7a0883b850d704c8853a
     *** ALL GOOD ***
 
 Version 2 ntt_asm simple implementation
+Commit Hash 7c0b7ee06b6cb7484fff500baccac4f65debe57f
     === Test 1: Keypair Generation ===
 
     ✓ Keypair generation test vector PASSED
